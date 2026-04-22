@@ -12,6 +12,36 @@
         <div class="col-md-4"></div>
         <div class="col-md-4">
 
+<center><h1>Registro Terraboba</h1></center>
+
+<form method="POST">
+
+<div class="form-group">
+    <label for="id">ID</label>
+    <input type="text" name="id" class="form-control" id="id">
+</div>
+
+<div class="form-group">
+    <label for="nom">Nombre</label>
+    <input type="text" name="nom" class="form-control" id="nom">
+</div>
+
+<div class="form-group">
+    <label for="tel">telefono</label>
+    <input type="text" name="tel" class="form-control" id="tel">
+</div>
+
+<div class="form-group">
+    <label for="sex">sexo</label>
+    <input type="text" name="sex" class="form-control" id="sex">
+    </div>
+    </form
+
+
+
+
+
+<center><input type="submit" value="enviar" class="btn btn/success" name="btn"></center>
         </div>
         <div class="col-md-4"></div>
         </div>
