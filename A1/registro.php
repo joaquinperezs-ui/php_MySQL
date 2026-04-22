@@ -12,7 +12,7 @@
         <div class="col-md-4"></div>
         <div class="col-md-4">
 
-<center><h1>Registro Terraboba</h1></center>
+<center><h1><font face="Elephant">Registro Terraboba</h1></font></center>
 
 <form method="POST">
 
